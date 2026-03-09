@@ -1,0 +1,14 @@
+node_modules/
+.env
+*.log
+.DS_Store
+client/build/
+ml-service/__pycache__/
+ml-service/*.pyc
+ml-service/*.h5
+ml-service/models/*.h5
+uploads/
+data/db/
+PlantVillage/
+*.wt
+*.lock

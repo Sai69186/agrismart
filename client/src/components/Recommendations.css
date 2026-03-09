@@ -1,0 +1,162 @@
+.recommendations-container {
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+}
+
+.recommendation-form {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  max-width: 500px;
+  margin: 0 auto;
+  width: 100%;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.form-group label {
+  font-size: 1.1rem;
+  font-weight: 600;
+  color: #2c3e50;
+}
+
+.form-group select {
+  padding: 12px;
+  border: 2px solid #27ae60;
+  border-radius: 8px;
+  font-size: 1rem;
+  cursor: pointer;
+  background: white;
+}
+
+.submit-button {
+  background: linear-gradient(135deg, #2ecc71 0%, #27ae60 100%);
+  color: white;
+  border: none;
+  padding: 15px;
+  border-radius: 10px;
+  font-size: 1.2rem;
+  cursor: pointer;
+  transition: transform 0.3s;
+  margin-top: 10px;
+}
+
+.submit-button:hover:not(:disabled) {
+  transform: translateY(-2px);
+}
+
+.submit-button:disabled {
+  background: #95a5a6;
+  cursor: not-allowed;
+}
+
+.recommendation-result {
+  margin-top: 30px;
+}
+
+.recommendation-card {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 20px;
+  margin-top: 20px;
+}
+
+.rec-item {
+  background: linear-gradient(135deg, #f8f9fa 0%, #e9ecef 100%);
+  padding: 20px;
+  border-radius: 10px;
+  display: flex;
+  gap: 15px;
+  align-items: flex-start;
+  border-left: 4px solid #27ae60;
+}
+
+.rec-icon {
+  font-size: 2rem;
+}
+
+.rec-item h3 {
+  color: #27ae60;
+  margin-bottom: 8px;
+  font-size: 1.1rem;
+}
+
+.rec-item p {
+  color: #2c3e50;
+  line-height: 1.5;
+}
+
+.advice-item {
+  background: linear-gradient(135deg, #fff3cd 0%, #ffeaa7 100%);
+  border-left: 4px solid #f39c12;
+}
+
+.advice-item h3 {
+  color: #f39c12;
+}
+
+.soil-advice-item {
+  background: linear-gradient(135deg, #d4edda 0%, #c3e6cb 100%);
+  border-left: 4px solid #28a745;
+}
+
+.soil-advice-item h3 {
+  color: #28a745;
+}
+
+.organic-item {
+  background: linear-gradient(135deg, #d1ecf1 0%, #bee5eb 100%);
+  border-left: 4px solid #17a2b8;
+}
+
+.organic-item h3 {
+  color: #17a2b8;
+}
+
+.what-to-do-item {
+  background: linear-gradient(135deg, #e7f3ff 0%, #cfe2ff 100%);
+  border-left: 4px solid #0d6efd;
+}
+
+.what-to-do-item h3 {
+  color: #0d6efd;
+}
+
+.season-item {
+  background: linear-gradient(135deg, #f8d7da 0%, #f5c2c7 100%);
+  border-left: 4px solid #dc3545;
+}
+
+.season-item h3 {
+  color: #dc3545;
+}
+
+.crop-info {
+  text-align: center;
+  font-size: 1.1rem;
+  color: #27ae60;
+  font-weight: 600;
+  margin-bottom: 20px;
+  padding: 10px;
+  background: #e8f5e9;
+  border-radius: 8px;
+}
+
+/* Make advice items span full width on larger screens */
+.advice-item,
+.soil-advice-item,
+.what-to-do-item,
+.season-item {
+  grid-column: 1 / -1;
+}
+
+@media (max-width: 768px) {
+  .recommendation-card {
+    grid-template-columns: 1fr;
+  }
+}

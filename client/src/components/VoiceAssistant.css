@@ -1,0 +1,124 @@
+.voice-container {
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+  align-items: center;
+}
+
+.language-selector {
+  display: flex;
+  gap: 15px;
+  align-items: center;
+  font-size: 1.1rem;
+}
+
+.language-selector select {
+  padding: 10px 20px;
+  border-radius: 8px;
+  border: 2px solid #27ae60;
+  font-size: 1rem;
+  cursor: pointer;
+}
+
+.mic-section {
+  margin: 30px 0;
+}
+
+.mic-button {
+  width: 150px;
+  height: 150px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #e74c3c 0%, #c0392b 100%);
+  color: white;
+  border: none;
+  cursor: pointer;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  font-size: 1.1rem;
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.mic-button:hover:not(:disabled) {
+  transform: scale(1.1);
+  box-shadow: 0 10px 30px rgba(231, 76, 60, 0.4);
+}
+
+.mic-button.listening {
+  animation: pulse 1.5s infinite;
+}
+
+@keyframes pulse {
+  0%, 100% { transform: scale(1); }
+  50% { transform: scale(1.1); }
+}
+
+.mic-icon {
+  font-size: 3rem;
+}
+
+.transcript-section,
+.response-section {
+  width: 100%;
+  max-width: 600px;
+}
+
+.transcript {
+  background: #ecf0f1;
+  padding: 20px;
+  border-radius: 10px;
+  font-size: 1.2rem;
+  font-style: italic;
+}
+
+.response-card {
+  background: #d5f4e6;
+  padding: 25px;
+  border-radius: 10px;
+  border-left: 5px solid #27ae60;
+}
+
+.response-card p {
+  font-size: 1.1rem;
+  line-height: 1.6;
+  margin-bottom: 15px;
+}
+
+.speak-button {
+  background: #3498db;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 1rem;
+}
+
+.tips-section {
+  margin-top: 30px;
+  background: #f8f9fa;
+  padding: 20px;
+  border-radius: 10px;
+  text-align: left;
+}
+
+.tips-section h4 {
+  color: #2c3e50;
+  margin-bottom: 15px;
+}
+
+.tips-section ul {
+  list-style: none;
+  padding: 0;
+}
+
+.tips-section li {
+  background: white;
+  padding: 10px 15px;
+  margin-bottom: 8px;
+  border-radius: 5px;
+  border-left: 3px solid #27ae60;
+  font-size: 0.95rem;
+}
